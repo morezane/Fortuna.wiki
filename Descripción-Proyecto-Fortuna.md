@@ -13,4 +13,9 @@ La caja, junto a Ignacio Nieto y Manuel Orellana recorrerá, la playa San Mateo,
 
 ![Proceso creativo](https://morezane.cl/fortuna/1.jpg)
 ![Proceso creativo](https://morezane.cl/fortuna/2.jpg)
-
+![Proceso creativo](https://morezane.cl/fortuna/3.jpg)
+![Proceso creativo](https://morezane.cl/fortuna/4.jpg)
+![Proceso creativo](https://morezane.cl/fortuna/5.jpg)
+![Proceso creativo](https://morezane.cl/fortuna/6.jpg)
+![Proceso creativo](https://morezane.cl/fortuna/7.jpg)
+![Proceso creativo](https://morezane.cl/fortuna/8.jpg)
